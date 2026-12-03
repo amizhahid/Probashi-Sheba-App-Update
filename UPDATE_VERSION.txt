@@ -1,4 +1,4 @@
 Probashi Sheba signed APK
 package=com.probashisheba.app
-versionName=1.11.28
-versionCode=78
+versionName=1.11.29
+versionCode=79
